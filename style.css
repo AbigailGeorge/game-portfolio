@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap');
+
+/* FONT FAMILY */
+.stack-sans-notch {
+  font-family: "Stack Sans Notch", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdfdfd;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+h1,h2,h3 {
+  text-align: center;
+  margin: 0.5em 0;
+}
+
+p {
+  max-width: 700px;
+  margin: 1em auto;
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.5em 1em;
+  margin-top: 1em;
+  border: none;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 1em;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #d587ff;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(20deg, #7f3ba79a, #000000fb);
+  color: #fff;
+}
+
+.hero h1 {
+  font-family: stack-sans-notch;
+  font-size: 4rem;
+  color: #ffffff;
+}
+
+.hero p {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+/* GAMES SECTION */
+.games {
+  padding: 4rem 2rem;
+  background: #491f6224;
+}
+
+.games h2 {
+  text-align: center;
+  font-family: stack-sans-notch;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #000;
+}
+
+.game-item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.game-video {
+  width: 700px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.game-description {
+ text-align: center;
+  max-width: 500px;
+  text-align: left;
+}
+
+.game-description h3 {
+  font-family: stack-sans-notch;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.game-description p {
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* BIO SECTION */
+.bio-section {
+  padding: 80px 20px;
+  min-height: 300px;
+  text-align: left;
+  background-color: #491f6236;
+}
+
+.bio-section h2 {
+  font-family: stack-sans-notch;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.bio-section p {
+  font-family: stack-sans-notch;
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0.5rem auto;
+  color: #333;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(20deg, #000000, #491f629a);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+footer h2 {
+  font-family: stack-sans-notch;
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+footer p {
+  font-family: stack-sans-notch;
+  font-size: 1.1rem;
+  color: #fff;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}

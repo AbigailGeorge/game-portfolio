@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Abigail George Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    // Scroll buttons
+    $(document).ready(() => {
+      $("#backToTop").click(() => $("html, body").animate({ scrollTop: 0 }, 800));
+    });
+  </script>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Abigail George</h1>
+      <p>Current Games Design and Development Student with experience in creative design and programming.</p>
+    </div>
+  </section>
+
+  <!-- GAMES SECTION -->
+  <section class="games">
+    <h2>~ Projects ~</h2>
+
+    <div class="game-item">
+      <video class="game-video" autoplay muted repeat>
+      <source src="Media/JellieShift Gameplay Trailer.mp4" type="video/mp4">        Your browser does not support the video tag.
+      </video>
+      <div class="game-description">
+        <h3>~ JellieShift (2025) ~</h3>
+        <p>~ JellieShift is a 2D puzzle-platformer. Discover crystals that empower your projectiles. Shoot projectiles at mutable objects to change their properties and navigate a maze.</p>
+        <p>~ Producer and Lead UI Designer </p>
+      </div>
+    </div>
+
+    <div class="game-item">
+      <video class="game-video" autoplay muted repeat>
+        <source src="Media/Cheetah - Made with Clipchamp.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="game-description">
+        <h3>~ 3D Modelling and Animation (2025) ~</h3>
+        <p>~ 3D Model of a Cheetah. Created in Blender and animated in Unity.</p>
+        <p> ~ 3D Asset Creator and Programmer</p>
+      </div>
+    </div>
+
+  </section>
+  <!-- BIO SECTION -->
+  <section class="bio-section">
+    <div class="bio-content">
+      <h2>~ About Me ~</h2>
+        <p> Hi, I'm Abigail</p>
+        <p> I am a 3rd year university student at Macquarie University, currently working on JellieShift as part of SeaBunny Studios.  </p>
+        <p> I have a passion for creative design in video games particularly in UI and am always seeking opportunities to learn something new. </p>
+        <p> I have a proficiency in industry-standard tools such as Unity, Blender and Adobe Creative Suite, C# and Java programming, and collaborative workflows using Git and Figma. </p>
+        <p> Feel free to contect me with the email below! </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Github Username: @abigailgeorge</p>
+    <p>Email: abigailgeorge@students.mq.edu.au</p>
+    <button id="backToTop">↑ Back to Top</button>
+  </footer>
+
+</body>
+</html>
